@@ -7,8 +7,9 @@ its star rating, written as UTF-8 text to entry.txt.
 import os
 
 REVIEW = (
-    'The knees came pre-scuffed, warranty denied because '
-    '"walking" counts as user error. ★☆☆☆☆'
+    "It sobs at insurance adverts, giggles at funerals, and hiccups "
+    "through my wedding vows — emotional settings clearly installed "
+    "backwards: ★★☆☆☆"
 )
 
 
